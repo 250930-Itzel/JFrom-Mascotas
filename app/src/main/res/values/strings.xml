@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">JFrom Mascotas</string>
+    <string name="form_title">Registro de mascota</string>
+    <string name="form_subtitle">Completa los datos de tu compañero</string>
+    <string name="error_required">Este campo es obligatorio</string>
+    <string name="error_weight">Ingresa un peso mayor que cero</string>
+    <string name="success_register">¡Mascota registrada correctamente!</string>
+</resources>
