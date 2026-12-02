@@ -4,7 +4,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
-import androidx.compose.runtime.*
+import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.KeyboardType
 
@@ -18,7 +18,8 @@ fun PetTextField(
     keyboardType: KeyboardType = KeyboardType.Text,
     singleLine: Boolean = true,
     isError: Boolean = false,
-    supportingText: String? = null
+    supportingText: String? = null,
+    leadingIcon: (@Composable () -> Unit)? = null
 ) {
     OutlinedTextField(
         value = value,
@@ -26,6 +27,7 @@ fun PetTextField(
             if (newValue.length <= maxLength) onValueChange(newValue)
         },
         label = { Text(label) },
+        leadingIcon = leadingIcon,
         modifier = modifier.fillMaxWidth(),
         singleLine = singleLine,
         isError = isError,
