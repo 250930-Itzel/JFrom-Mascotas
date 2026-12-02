@@ -15,6 +15,13 @@ Proyecto creado desde cero para la práctica de la semana 8 de **Programación d
 ## Abrir
 Abre la carpeta raíz del repositorio en Android Studio y espera a que termine Gradle Sync. Ejecuta la app en un emulador o dispositivo Android 8.0 (API 26) o superior.
 
+## Datos académicos
+- Alumna: Itzel Joseline Sánchez Hernández
+- Matrícula: 250930
+- Institución: Universidad Tecnológica de Xicotepec de Juárez
+- Asignatura: Programación de Aplicaciones Móviles
+- Grupo indicado en la guía: C
+
 ## Paquete
 `com.example.jfrommascotas`
 
